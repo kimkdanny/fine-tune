@@ -1,0 +1,8 @@
+python-dotenv>=1.0.0
+transformers>=4.57.0
+torch>=2.0.0
+peft>=0.7.1
+pillow>=10.0.0
+datasets>=2.14.0
+accelerate>=0.24.0
+opencv-python>=4.8.0
